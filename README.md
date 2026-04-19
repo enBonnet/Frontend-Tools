@@ -141,6 +141,7 @@ A curated collection of essential tools, resources, and utilities for frontend d
 - [Font Squirrel](https://www.fontsquirrel.com/) - Free fonts
 - [Urban Fonts](https://www.urbanfonts.com/) - Free fonts
 - [Google Fonts](https://fonts.google.com/) - Web fonts
+- [FontsWiki](https://fontswiki.com/) - Font downloads, pairing guides, and font-in-use references
 
 ### Visual Resources
 
