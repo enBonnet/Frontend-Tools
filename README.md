@@ -171,6 +171,7 @@ A curated collection of essential tools, resources, and utilities for frontend d
 
 ## Learning Resources
 
+- [BestJSON: Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers) - JavaScript safe-integer limits, JSON precision loss, and string identifiers
 - [W3Schools CSS](https://www.w3schools.com/css/) - CSS tutorials
 - [Use Hooks](https://usehooks.com) - React Hooks recipes
 - [Divjoy](https://divjoy.com/) - React codebase generator
